@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AETHERA — Digital Media Campaign Planning Blueprint</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Futuristic Grid & Ambient Glow -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-top"></div>
+    <div class="bg-glow bg-glow-bottom"></div>
+
+    <!-- Minimal Landing Page Top Bar (Tanpa Menu Navigasi Website) -->
+    <header class="lp-topbar" id="topbar">
+      <div class="container topbar-inner">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          AETHERA
+        </div>
+
+        <div class="topbar-status">
+          <span class="status-pill">
+            <span class="pulse-dot"></span>
+            Kuota Audit Minggu Ini: <strong id="slotCount">4 Tersisa</strong>
+          </span>
+          <a
+            href="#hero-form"
+            class="btn btn-sm btn-outline topbar-cta"
+            id="stickyCta"
+            >Klaim Blueprint</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ABOVE THE FOLD: Split Hero + Direct Conversion Form -->
+      <section class="hero-lp" id="hero-form">
+        <div class="container hero-grid">
+          <!-- Left: Value Proposition & Module Proof -->
+          <div class="hero-copy reveal">
+            <div class="eyebrow">CAMPAIGN PLANNING FOR DIGITAL MEDIA</div>
+            <h1>
+              Hentikan Upaya Terfragmentasi. Bangun
+              <span class="text-gradient">Simfoni Kampanye Digital.</span>
+            </h1>
+            <p class="hero-lead">
+              Di tengah proyeksi belanja iklan digital global sebesar
+              <strong>$1,4 triliun pada 2034</strong>, pesan tanpa rencana mudah
+              tenggelam. Kami merancang arsitektur kampanye berbasis data dari
+              penetapan <em>SMART Goals</em> hingga integrasi jadwal media
+              lintas kanal.
+            </p>
+
+            <ul class="hero-bullets">
+              <li>
+                <strong>674% Lebih Berpeluang Sukses</strong> dengan perencanaan
+                terorganisasi (Samiha Nawar, 2025).
+              </li>
+              <li>
+                <strong>5 Pilar Terintegrasi:</strong> Goal &amp; Tracking,
+                Campaign Insight, Segmentation, Offer &amp; Message, dan Media
+                Schedule.
+              </li>
+              <li>
+                <strong>Terbukti pada Studi Kasus Nyata:</strong> Akselerasi
+                +30% penjualan online &amp; +20% <em>brand mentions</em>.
+              </li>
+            </ul>
+
+            <div class="hero-proof-strip">
+              <div class="proof-stat">
+                <strong>674%</strong>
+                <span>Peluang Sukses Lebih Tinggi</span>
+              </div>
+              <div class="proof-sep"></div>
+              <div class="proof-stat">
+                <strong>$1.4 T</strong>
+                <span>Ad Spend Global 2034</span>
+              </div>
+              <div class="proof-sep"></div>
+              <div class="proof-stat">
+                <strong>100%</strong>
+                <span>Terukur via KPI &amp; GA4</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Primary Lead Capture Card (Above the Fold) -->
+          <div class="hero-form-card reveal">
+            <div class="form-card-header">
+              <span class="form-tag">PENAWARAN EKSKLUSIF</span>
+              <h2>Dapatkan Campaign Blueprint Gratis</h2>
+              <p>
+                Isi data bisnis Anda untuk menerima rancangan strategi 5 pilar
+                dalam 24 jam.
+              </p>
+            </div>
+
+            <form id="leadForm">
+              <div class="form-group">
+                <label for="fullName">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  placeholder="Contoh: Raka Pratama"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="brandName">Nama Merek / Perusahaan</label>
+                <input
+                  type="text"
+                  id="brandName"
+                  placeholder="Contoh: EcoWear Indonesia"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contactInfo">Email Bisnis atau WhatsApp</label>
+                <input
+                  type="text"
+                  id="contactInfo"
+                  placeholder="raka@bisnis.com / 0812-xxxx-xxxx"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="primaryGoal"
+                  >Target Utama Kampanye (SMART Goal)</label
+                >
+                <select id="primaryGoal">
+                  <option value="Meningkatkan Penjualan Online (+30%)">
+                    Meningkatkan Penjualan Online (+30%)
+                  </option>
+                  <option value="Meningkatkan Trafik Website (+20%)">
+                    Meningkatkan Trafik Website (+20%)
+                  </option>
+                  <option value="Meningkatkan Brand Mentions (+20%)">
+                    Meningkatkan Brand Mentions (+20%)
+                  </option>
+                  <option value="Peluncuran Produk Baru Terintegrasi">
+                    Peluncuran Produk Baru Terintegrasi
+                  </option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Klaim Blueprint Kampanye Gratis
+              </button>
+              <p class="form-note">
+                Gratis tanpa kewajiban kontrak &bull; Kerahasiaan data terjamin
+              </p>
+              <p class="form-feedback" id="formFeedback"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Problem vs Solution (Why Campaign Planning is a Game-Changer) -->
+      <section class="lp-section section-surface">
+        <div class="container">
+          <div class="lp-heading reveal">
+            <span class="eyebrow"
+              >WHY CAMPAIGN PLANNING IS YOUR GAME-CHANGER</span
+            >
+            <h2>Mengapa Banyak Kampanye Digital Gagal Mencapai ROI?</h2>
+            <p>
+              Perbedaan mendasar antara menjalankan iklan secara acak dengan
+              sistem perencanaan media digital AETHERA.
+            </p>
+          </div>
+
+          <div class="vs-grid reveal">
+            <div class="vs-card vs-before">
+              <span class="vs-badge badge-muted"
+                >TANPA PERENCANAAN (FRAGMENTED)</span
+              >
+              <h3>Pesan Hilang dalam Kebisingan Pasar</h3>
+              <ul>
+                <li>
+                  Tujuan tidak spesifik (sekadar ingin "lebih banyak
+                  pengunjung") tanpa tolok ukur jelas.
+                </li>
+                <li>
+                  Tidak memahami pergeseran perilaku konsumen maupun strategi
+                  iklan kompetitor.
+                </li>
+                <li>
+                  Pesan hanya menonjolkan fitur teknis tanpa
+                  <em>Unique Value Proposition</em>.
+                </li>
+                <li>
+                  Kanal media sosial, iklan pencarian, dan email berjalan
+                  terpisah tanpa sinergi.
+                </li>
+              </ul>
+            </div>
+
+            <div class="vs-card vs-after">
+              <span class="vs-badge badge-blue"
+                >SISTEM AETHERA (METICULOUSLY PLANNED)</span
+              >
+              <h3>Keunggulan Terorganisasi &amp; Maximised ROI</h3>
+              <ul>
+                <li>
+                  <strong>SMART Goals &amp; KPIs:</strong> Target spesifik,
+                  terukur, dan dipantau lewat dasbor <em>real-time</em>.
+                </li>
+                <li>
+                  <strong>Deep Campaign Insight:</strong> Riset pasar, analisis
+                  kompetitor, SWOT, dan riset audiens.
+                </li>
+                <li>
+                  <strong>Benefits &amp; Storytelling:</strong> Penawaran
+                  memikat dengan CTA tegas dan konsisten.
+                </li>
+                <li>
+                  <strong>Channel Synergy:</strong> Penjadwalan terpadu dan
+                  alokasi anggaran berbasis ROI.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: The 5-Pillar Execution Blueprint -->
+      <section class="lp-section">
+        <div class="container">
+          <div class="lp-heading reveal">
+            <span class="eyebrow">APA YANG ANDA DAPATKAN DALAM BLUEPRINT</span>
+            <h2>5 Komponen Utama Perencanaan Media Digital</h2>
+            <p>
+              Klik setiap tahapan untuk melihat rincian metodologi yang kami
+              susun khusus untuk bisnis Anda.
+            </p>
+          </div>
+
+          <div class="pillars-container reveal">
+            <div class="pillar-nav" id="pillarTabs">
+              <button type="button" class="pillar-btn active" data-index="0">
+                <span class="p-num">01</span>
+                <span class="p-label">Goal Setting &amp; Tracking</span>
+              </button>
+              <button type="button" class="pillar-btn" data-index="1">
+                <span class="p-num">02</span>
+                <span class="p-label">Campaign Insight</span>
+              </button>
+              <button type="button" class="pillar-btn" data-index="2">
+                <span class="p-num">03</span>
+                <span class="p-label">Segmentation &amp; Targeting</span>
+              </button>
+              <button type="button" class="pillar-btn" data-index="3">
+                <span class="p-num">04</span>
+                <span class="p-label">Offer &amp; Message</span>
+              </button>
+              <button type="button" class="pillar-btn" data-index="4">
+                <span class="p-num">05</span>
+                <span class="p-label">Media Schedule Integration</span>
+              </button>
+            </div>
+
+            <div class="pillar-detail-card">
+              <div class="pillar-detail-top">
+                <span class="eyebrow" id="detailStep">KOMPONEN 01 DARI 05</span>
+                <h3 id="detailTitle">Goal Setting and Tracking</h3>
+                <p id="detailDesc"></p>
+              </div>
+              <div class="pillar-items-grid" id="detailItems"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Social Proof / Study Case (EcoWear) -->
+      <section class="lp-section section-surface">
+        <div class="container">
+          <div class="lp-heading reveal">
+            <span class="eyebrow">STUDI KASUS PENERAPAN</span>
+            <h2>Bagaimana EcoWear Meraih +30% Penjualan Online</h2>
+            <p>
+              Penerapan langsung kerangka 5 pilar pada merek fesyen
+              berkelanjutan (<em>Sustainable Fashion</em>) di pasar Inggris.
+            </p>
+          </div>
+
+          <div class="case-panel reveal">
+            <div class="case-summary">
+              <span class="case-pill"
+                >SUSTAINABLE FASHION &bull; Q2 CAMPAIGN</span
+              >
+              <h3>Tantangan &amp; Sasaran SMART</h3>
+              <p>
+                <strong>EcoWear</strong> menargetkan pertumbuhan penjualan
+                daring dan kesadaran merek di kalangan milenial peduli
+                lingkungan usia <strong>25–35 tahun</strong> melalui kampanye
+                terintegrasi.
+              </p>
+
+              <div class="case-results-row">
+                <div class="case-metric">
+                  <strong>+30%</strong>
+                  <span>Peningkatan Penjualan Online</span>
+                </div>
+                <div class="case-metric">
+                  <strong>+20%</strong>
+                  <span>Kenaikan Brand Mentions (Q2)</span>
+                </div>
+              </div>
+
+              <a href="#hero-form" class="btn btn-primary"
+                >Terapkan Strategi Ini di Bisnis Anda</a
+              >
+            </div>
+
+            <div class="case-breakdown">
+              <div class="breakdown-step">
+                <h4>1. Audience &amp; Segmentation</h4>
+                <p>
+                  Milenial usia 25–35 tahun yang memiliki minat pada
+                  keberlanjutan (<em>sustainability</em>) dan konsumsi etis (<em
+                    >ethical consumption</em
+                  >).
+                </p>
+              </div>
+              <div class="breakdown-step">
+                <h4>2. Multi-Channel Integration</h4>
+                <p>
+                  <strong>Instagram</strong> (Influencer marketing &amp;
+                  shopping ads), <strong>TikTok</strong> (Short-form video),
+                  <strong>Google Search Ads</strong> (Kata kunci ramah
+                  lingkungan), dan <strong>Email Marketing</strong> (Program
+                  loyalitas).
+                </p>
+              </div>
+              <div class="breakdown-step">
+                <h4>3. Offer, Content &amp; Tracking</h4>
+                <p>
+                  Tur pabrik <em>behind-the-scenes</em>, edukasi material ramah
+                  lingkungan, diskon terbatas <em>"Green" discounts</em>, serta
+                  pelacakan via <strong>Google Analytics</strong>,
+                  <em>social media insights</em>, dan
+                  <em>direct attribution links</em>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: 2025 Roadmap & Interactive Campaign Previewer -->
+      <section class="lp-section">
+        <div class="container">
+          <div class="lp-heading reveal">
+            <span class="eyebrow">ROADMAP TO SUCCESS IN 2025</span>
+            <h2>Pilar Strategis Memenangkan Lanskap Digital 2025</h2>
+          </div>
+
+          <div class="roadmap-row reveal">
+            <div class="road-item">
+              <span>01</span>
+              <h3>Meaningful Connections</h3>
+              <p>
+                Mengubah kebisingan digital menjadi keterlibatan audiens yang
+                autentik dan pertumbuhan bisnis terukur.
+              </p>
+            </div>
+            <div class="road-item">
+              <span>02</span>
+              <h3>Leverage Trends</h3>
+              <p>
+                Memanfaatkan <em>social video</em>, analitik berbasis AI (<em
+                  >AI-driven analytics</em
+                >), dan alat otomasi untuk keunggulan kompetitif.
+              </p>
+            </div>
+            <div class="road-item">
+              <span>03</span>
+              <h3>Plan with Precision</h3>
+              <p>
+                Fokus pada tujuan yang jernih, wawasan audiens mendalam,
+                pemilihan kanal optimal, dan pengelolaan anggaran disiplin.
+              </p>
+            </div>
+          </div>
+
+          <!-- Mini Interactive Previewer -->
+          <div class="previewer-card reveal">
+            <div class="previewer-left">
+              <span class="eyebrow">PRATINJAU CEPAT</span>
+              <h3>Simulasi Fokus Kampanye Anda</h3>
+              <p>
+                Pilih sasaran utama Anda untuk melihat rekomendasi metrik KPI
+                dan kombinasi kanal yang sesuai.
+              </p>
+
+              <div class="mode-selector" id="modeSelector">
+                <button type="button" class="mode-btn active" data-mode="sales">
+                  Penjualan Online (+30%)
+                </button>
+                <button type="button" class="mode-btn" data-mode="traffic">
+                  Trafik Website (+20%)
+                </button>
+                <button type="button" class="mode-btn" data-mode="awareness">
+                  Brand Mentions (+20%)
+                </button>
+              </div>
+            </div>
+
+            <div class="previewer-right">
+              <div class="prev-box">
+                <span>Rekomendasi KPI &amp; Tracking</span>
+                <p id="prevKpi"></p>
+              </div>
+              <div class="prev-box">
+                <span>Sinergi Kanal &amp; Pesan Utama</span>
+                <p id="prevChannel"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CONVERSION BANNER (Single Goal Closing) -->
+      <section class="lp-closing">
+        <div class="container closing-box reveal">
+          <span class="eyebrow"
+            >THE FUTURE BELONGS TO THE METICULOUSLY PLANNED</span
+          >
+          <h2>
+            Siap Mengubah Rencana Pemasaran Anda Menjadi Pertumbuhan Nyata?
+          </h2>
+          <p>
+            Klaim dokumen perencanaan kampanye digital 5 pilar Anda sekarang
+            sebelum kuota mingguan penuh.
+          </p>
+          <a href="#hero-form" class="btn btn-primary btn-lg" id="focusFormBtn"
+            >Klaim Campaign Blueprint Gratis Sekarang</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Landing Page Footer (Tanpa Sitemap / Menu Website) -->
+    <footer class="lp-footer">
+      <div class="container footer-inner">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          AETHERA
+        </div>
+        <p>
+          &copy; 2026 Aethera Digital Media Campaign Planning. Hak Cipta
+          Dilindungi.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
